@@ -1,0 +1,6 @@
+.terraform
+my-ec2-key
+my-ec2-key.pub
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
